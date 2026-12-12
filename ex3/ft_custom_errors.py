@@ -1,31 +1,31 @@
 class GardenError(Exception):
-    def __init__(self, message="Unknown garden error") -> None:
+    def __init__(self, message: str = "Unknown garden error") -> None:
         super().__init__(message)
 
 
 class PlantError(GardenError):
-    def __init__(self, message="Unknown plant error") -> None:
+    def __init__(self, message: str = "Unknown plant error") -> None:
         super().__init__(message)
 
 
 class WaterError(GardenError):
-    def __init__(self, message="Not enough water in the tank!") -> None:
+    def __init__(self, message: str = "Not enough water in the tank!") -> None:
         super().__init__(message)
 
 
-def check_plant(name, is_wilting):
+def check_plant(name: str, is_wilting: bool) -> None:
     if is_wilting:
         raise PlantError(f"The {name} plant is wilting!")
     print(f"{name} is healthy")
 
 
-def check_water(water_level):
+def check_water(water_level: int) -> None:
     if water_level < 100:
         raise WaterError("Not enough water in the tank!")
     print("Water level is fine")
 
 
-def ft_custom_errors():
+def ft_custom_errors() -> None:
     print("=== Custom Garden Errors Demo ===\n")
 
     print("Testing PlantError...")
