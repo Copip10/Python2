@@ -1,16 +1,12 @@
-from typing import Any
-
-
 def garden_operations(data: int) -> None:
     if data == 0:
         int('abc')
     if data == 1:
-        10 / 0
+        a = 10/0
     if data == 2:
         open("xej/jdejjsucdheuduejduejdeujzio/nxdejdidejudjeujeddszzaassaeaeu")
     if data == 3:
-        text: Any = "aj"
-        text + 10
+        a = "aj" + 10
 
 
 def test_error_types() -> None:
